@@ -11,6 +11,7 @@ I enjoy turning ideas into practical software and connected-device prototypes, f
 | Area | Technologies |
 |:---|:---|
 | Web | JavaScript, TypeScript, React, Next.js, HTML, CSS |
+| Backend & databases | Java, Spring Boot, PHP, MySQL, SQLite |
 | Mobile | Flutter, Dart |
 | Embedded & IoT | ESP32, Arduino, C++ |
 | Development | Git, GitHub, Vercel |
@@ -19,11 +20,11 @@ I enjoy turning ideas into practical software and connected-device prototypes, f
 
 | Project | Overview |
 |:---|:---|
-| [Fleet Inventory Manager](https://github.com/sunerarajakaruna/fleet-inventory-manager) | JavaScript application for fleet inventory management. |
+| [Fleet Inventory Manager](https://github.com/sunerarajakaruna/fleet-inventory-manager) | Full-stack inventory and order management system with React, Spring Boot and MySQL. |
 | LinguaVoice | Flutter voice translation app with ten languages, transcript review and conversation tools. |
-| Cricket Live Scoreboard | Next.js platform for match management, ball-by-ball scoring and live stream overlays. |
+| Cricket Match Platform | Next.js club match records, player statistics and scoring workflows. |
 | ESP32 Attendance Prototype | Connected attendance device prototype with a camera, touchscreen and embedded firmware. |
-| [Personal Finance Management System](https://github.com/sunerarajakaruna/PFMS-1) | PHP-based finance management project. |
+| [Personal Finance Management System](https://github.com/sunerarajakaruna/PFMS-1) | PHP and SQLite personal finance management prototype. |
 
 ## Web projects
 
